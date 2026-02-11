@@ -1,0 +1,18 @@
+2026-01-16 21:35:57.834878+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "LIB_USER" not found (this database is empty); SQL statement:
+select u1_0.id,u1_0.email,u1_0.firstname,u1_0.lastname,u1_0.password from lib_user u1_0 where u1_0.email=? [42104-240]
+2026-01-16 21:37:59.411183+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "LIB_USER" not found (this database is empty); SQL statement:
+select u1_0.id,u1_0.email,u1_0.firstname,u1_0.lastname,u1_0.password from lib_user u1_0 where u1_0.email=? [42104-240]
+2026-01-16 21:38:45.292694+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "LIB_USER" not found (this database is empty); SQL statement:
+select u1_0.id,u1_0.email,u1_0.firstname,u1_0.lastname,u1_0.password from lib_user u1_0 where u1_0.email=? [42104-240]
+2026-01-16 21:39:16.335536+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "USER_ROLE" not found (this database is empty); SQL statement:
+INSERT INTO user_role (id, name, description) VALUES (1, 'ROLE_ADMIN', 'Administrator'), (2, 'ROLE_LIBRARIAN', 'Librarian'), (3, 'ROLE_PUBLISHER', 'Publisher'), (4, 'ROLE_READER', 'Reader') [42104-240]
+2026-01-16 21:39:24.165007+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "USER_ROLE" not found (this database is empty); SQL statement:
+INSERT INTO user_role (id, name, description) VALUES (1, 'ROLE_ADMIN', 'Administrator'), (2, 'ROLE_LIBRARIAN', 'Librarian'), (3, 'ROLE_PUBLISHER', 'Publisher'), (4, 'ROLE_READER', 'Reader') [42104-240]
+2026-01-16 21:49:08.605154+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "USER_ROLE" not found (this database is empty); SQL statement:
+INSERT INTO user_role (id, name, description) VALUES (1, 'ROLE_ADMIN', 'Administrator'), (2, 'ROLE_LIBRARIAN', 'Librarian'), (3, 'ROLE_PUBLISHER', 'Publisher'), (4, 'ROLE_READER', 'Reader') [42104-240]

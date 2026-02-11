@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin - Users</title>
+    <link th:href="@{/css/admin.css}" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+    <h2>Users List</h2>
+
+    <table>
+        <thead>
+        <tr>
+            <th>ID</th>
+            <th>Full Name</th>
+            <th>Email</th>
+            <th>Highest Role</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr th:each="user, iterStat : ${users}" th:class="${iterStat.index % 2 == 0} ? 'table-light' : 'table-secondary'">
+            <td th:text="${user.id}">1</td>
+            <td>
+                <a th:href="@{|/admin/users/${user.id}|}"
+                   th:text="${user.firstname} + ' ' + ${user.lastname}">John Doe</a>
+            </td>
+            <td th:text="${user.email}">user@example.com</td>
+            <td th:text="${highestRoles[user.id]?.name}">ROLE_USER</td>
+        </tr>
+        </tbody>
+    </table>
+</div>
+</body>
+</html>
